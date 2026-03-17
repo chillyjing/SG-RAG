@@ -1,0 +1,1 @@
+seems that box of input is xywh, which will be transform to xyxy, than to cxcywh, and the model's output is also cxcywh, which is in set [0, 1]

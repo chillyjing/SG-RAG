@@ -1,0 +1,63 @@
+# 数据文件
+*.json
+*.csv
+*.xlsx
+*.xls
+*.txt
+*.tsv
+*.xml
+*.yaml
+*.yml
+
+*.pyc
+
+# 图片文件
+*.jpg
+*.jpeg
+*.png
+*.gif
+*.bmp
+*.tiff
+*.ico
+*.svg
+*.webp
+
+# 模型文件
+*.pth
+*.pt
+*.bin
+*.onnx
+*.tflite
+*.pb
+*.h5
+*.hdf5
+*.weights
+*.model
+*.ckpt*
+*.safetensors
+
+# 缓存文件
+__pycache__/
+
+# 日志文件
+*.log
+logs/
+log/
+
+# 临时文件
+tmp/
+temp/
+*.tmp
+
+# 编译文件
+*.so
+*.dylib
+*.dll
+dist/
+build/
+*.egg-info/
+
+lib/
+kernels/
+uploads/
+backup/

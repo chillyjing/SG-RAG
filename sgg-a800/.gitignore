@@ -1,0 +1,14 @@
+ckpt*/
+pth/
+*.json
+.idea/
+__pycache__/
+*.out
+*.pth
+mamba*/
+causal*/
+*.log
+kge/
+*.jpg
+*.png
+backup/
